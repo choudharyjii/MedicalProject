@@ -1,0 +1,6 @@
+C:\Users\Admin\Desktop\Practice\PharmaPath.Database\bin\Debug\PharmaPath.Database.dacpac
+C:\Users\Admin\Desktop\Practice\PharmaPath.Database\bin\Debug\Mahyco.ADC.Database.dll
+C:\Users\Admin\Desktop\Practice\PharmaPath.Database\bin\Debug\Mahyco.ADC.Database.pdb
+C:\Users\Admin\Desktop\Practice\PharmaPath.Database\obj\Debug\PharmaPath.Database.sqlproj.AssemblyReference.cache
+C:\Users\Admin\Desktop\Practice\PharmaPath.Database\obj\Debug\Mahyco.ADC.Database.dll
+C:\Users\Admin\Desktop\Practice\PharmaPath.Database\obj\Debug\Mahyco.ADC.Database.pdb

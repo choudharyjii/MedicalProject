@@ -1,0 +1,90 @@
+DateTime,LogLevel,Application,SessionKey,UserId,RequestUri,Message
+2025-11-23 22:25:56.9555,Error,,,, ,"System.ArgumentException: Option not supported (Parameter 'trustservercertificate')
+   at MySql.Data.MySqlClient.MySqlConnectionStringBuilder.GetOption(String key)
+   at MySql.Data.MySqlClient.MySqlConnectionStringBuilder.set_Item(String keyword, Object value)
+   at System.Data.Common.DbConnectionStringBuilder.set_ConnectionString(String value)
+   at MySql.Data.MySqlClient.MySqlConnectionStringBuilder..ctor(String connectionString, Boolean isAnalyzed)
+   at MySql.Data.MySqlClient.MySqlConnection.set_ConnectionString(String value)
+   at MySql.Data.MySqlClient.MySqlConnection..ctor(String connectionString)
+   at PharmaPath.Data.DapperContext.CreateConnection() in C:\Users\Admin\Desktop\PharmaPath\PharmaPath.Data\DapperContext.cs:line 18
+   at PharmaPath.Data.GenericRepository.LoadData[T,U](String storedProcedure, U parameters) in C:\Users\Admin\Desktop\PharmaPath\PharmaPath.Data\GenericRepository.cs:line 26
+   at PharmaPath.Data.Repositories.UserRepository.AuthenticateUser(String userName, String password) in C:\Users\Admin\Desktop\PharmaPath\PharmaPath.Data\Repositories\UserRepository.cs:line 30
+   at PharmaPath.Service.Services.UserService.AuthenticateViaDatabase(FilterUserModel userLoginModel) in C:\Users\Admin\Desktop\PharmaPath\PharmaPath.Service\Services\UserService.cs:line 24
+   at PharmaPath.API.Controllers.UserController.AuthenticateUser(FilterUserModel userLoginModel) in C:\Users\Admin\Desktop\PharmaPath\PharmaPath.API\Controllers\UserController.cs:line 34
+   at lambda_method6(Closure, Object)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|6_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at AspNetCoreRateLimit.RateLimitMiddleware`1.Invoke(HttpContext context) in C:\Users\User\Documents\Github\AspNetCoreRateLimit\src\AspNetCoreRateLimit\Middleware\RateLimitMiddleware.cs:line 124
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at ErrorHandlingMiddleware.InvokeAsync(HttpContext context) in C:\Users\Admin\Desktop\PharmaPath\PharmaPath.API\using NLog.Extensions.Logging.cs:line 17"
+2025-11-23 22:27:28.5927,Error,,,, ,"System.ArgumentException: Option not supported (Parameter 'trustservercertificate')
+   at MySql.Data.MySqlClient.MySqlConnectionStringBuilder.GetOption(String key)
+   at MySql.Data.MySqlClient.MySqlConnectionStringBuilder.set_Item(String keyword, Object value)
+   at System.Data.Common.DbConnectionStringBuilder.set_ConnectionString(String value)
+   at MySql.Data.MySqlClient.MySqlConnectionStringBuilder..ctor(String connectionString, Boolean isAnalyzed)
+   at MySql.Data.MySqlClient.MySqlConnection.set_ConnectionString(String value)
+   at MySql.Data.MySqlClient.MySqlConnection..ctor(String connectionString)
+   at PharmaPath.Data.DapperContext.CreateConnection() in C:\Users\Admin\Desktop\PharmaPath\PharmaPath.Data\DapperContext.cs:line 18
+   at PharmaPath.Data.GenericRepository.LoadData[T,U](String storedProcedure, U parameters) in C:\Users\Admin\Desktop\PharmaPath\PharmaPath.Data\GenericRepository.cs:line 26
+   at PharmaPath.Data.Repositories.UserRepository.AuthenticateUser(String userName, String password) in C:\Users\Admin\Desktop\PharmaPath\PharmaPath.Data\Repositories\UserRepository.cs:line 30
+   at PharmaPath.Service.Services.UserService.AuthenticateViaDatabase(FilterUserModel userLoginModel) in C:\Users\Admin\Desktop\PharmaPath\PharmaPath.Service\Services\UserService.cs:line 24
+   at PharmaPath.API.Controllers.UserController.AuthenticateUser(FilterUserModel userLoginModel) in C:\Users\Admin\Desktop\PharmaPath\PharmaPath.API\Controllers\UserController.cs:line 34
+   at lambda_method6(Closure, Object)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|6_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at AspNetCoreRateLimit.RateLimitMiddleware`1.Invoke(HttpContext context) in C:\Users\User\Documents\Github\AspNetCoreRateLimit\src\AspNetCoreRateLimit\Middleware\RateLimitMiddleware.cs:line 124
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at ErrorHandlingMiddleware.InvokeAsync(HttpContext context) in C:\Users\Admin\Desktop\PharmaPath\PharmaPath.API\using NLog.Extensions.Logging.cs:line 17"
+2025-11-23 22:31:49.9646,Error,,,, ,"Microsoft.Data.SqlClient.SqlException (0x80131904): Invalid object name 'dbo.AutheticateUser'.
+   at Microsoft.Data.SqlClient.SqlCommand.<>c.<ExecuteDbDataReaderAsync>b__209_0(Task`1 result)
+   at System.Threading.Tasks.ContinuationResultTaskFromResultTask`2.InnerInvoke()
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+--- End of stack trace from previous location ---
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+   at System.Threading.Tasks.Task.ExecuteWithThreadLocal(Task& currentTaskSlot, Thread threadPoolThread)
+--- End of stack trace from previous location ---
+   at Dapper.SqlMapper.QueryAsync[T](IDbConnection cnn, Type effectiveType, CommandDefinition command) in /_/Dapper/SqlMapper.Async.cs:line 418
+   at PharmaPath.Data.GenericRepository.LoadData[T,U](String storedProcedure, U parameters) in C:\Users\Admin\Desktop\PharmaPath\PharmaPath.Data\GenericRepository.cs:line 28
+   at PharmaPath.Data.Repositories.UserRepository.AuthenticateUser(String userName, String password) in C:\Users\Admin\Desktop\PharmaPath\PharmaPath.Data\Repositories\UserRepository.cs:line 30
+   at PharmaPath.Service.Services.UserService.AuthenticateViaDatabase(FilterUserModel userLoginModel) in C:\Users\Admin\Desktop\PharmaPath\PharmaPath.Service\Services\UserService.cs:line 24
+   at PharmaPath.API.Controllers.UserController.AuthenticateUser(FilterUserModel userLoginModel) in C:\Users\Admin\Desktop\PharmaPath\PharmaPath.API\Controllers\UserController.cs:line 34
+   at lambda_method6(Closure, Object)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|6_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at AspNetCoreRateLimit.RateLimitMiddleware`1.Invoke(HttpContext context) in C:\Users\User\Documents\Github\AspNetCoreRateLimit\src\AspNetCoreRateLimit\Middleware\RateLimitMiddleware.cs:line 124
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at ErrorHandlingMiddleware.InvokeAsync(HttpContext context) in C:\Users\Admin\Desktop\PharmaPath\PharmaPath.API\using NLog.Extensions.Logging.cs:line 17
+ClientConnectionId:894298cb-c9ad-401e-adcb-b87a23409ba7
+Error Number:208,State:1,Class:16"

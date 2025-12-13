@@ -1,0 +1,64 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>PharmaPath.API</name>
+    </assembly>
+    <members>
+        <member name="M:PharmaPath.API.Controllers.MedicineController.#ctor(Microsoft.Extensions.Logging.ILogger{PharmaPath.API.Controllers.MedicineController},PharmaPath.Service.Services.IMedicineServices)">
+            <summary>
+            This constructor
+            </summary>
+            <param name="logger"></param>
+            <param name="medicineService"></param>
+        </member>
+        <member name="M:PharmaPath.API.Controllers.MedicineController.MedicineGetAll">
+            <summary>
+            Gets the list of all Medicine.
+            </summary>
+        </member>
+        <member name="M:PharmaPath.API.Controllers.MedicineController.MedicineGetById(System.Int32)">
+            <summary>
+            Gets the Medicine details by id.
+            </summary>
+        </member>
+        <member name="M:PharmaPath.API.Controllers.MedicineController.MedicineSave(PharmaPath.Service.DataModel.MedicineModel)">
+            <summary>
+            Save the Medicine details.
+            </summary>
+            <param name="medicineModel"></param>
+            <returns></returns>
+        </member>
+        <member name="M:PharmaPath.API.Controllers.MedicineController.MedicineDelete(System.Int32)">
+            <summary>
+            Delete the Medicine details by id.
+            </summary>
+        </member>
+        <member name="M:PharmaPath.API.Controllers.UserController.#ctor(PharmaPath.Service.Services.IUserService,PharmaPath.Service.Services.ILdapAuthenticatorService,ICryptoService)">
+            <summary>
+            This constructor
+            </summary>
+            <param name="logger"></param>
+        </member>
+        <member name="T:PharmaPath.API.Extensions.ServiceCollectionExtensions">
+            <summary>
+            The service collection extensions
+            </summary>
+        </member>
+        <member name="M:PharmaPath.API.Extensions.ServiceCollectionExtensions.RegisterServiceClasses(Microsoft.Extensions.DependencyInjection.IServiceCollection,Microsoft.Extensions.DependencyInjection.ServiceLifetime,System.String)">
+            <summary>
+            Register the service classes
+            </summary>
+            <param name="services">The service</param>
+            <param name="lifetime">Life time</param>
+            <param name="filterType">Filter type</param>
+        </member>
+        <member name="M:PharmaPath.API.Extensions.ServiceCollectionExtensions.RegisterRepositoryClasses(Microsoft.Extensions.DependencyInjection.IServiceCollection,Microsoft.Extensions.DependencyInjection.ServiceLifetime,System.String)">
+            <summary>
+            Register the repository classes
+            </summary>
+            <param name="services">The service</param>
+            <param name="lifetime">Life time</param>
+            <param name="filterType">Filter type</param>
+        </member>
+    </members>
+</doc>
